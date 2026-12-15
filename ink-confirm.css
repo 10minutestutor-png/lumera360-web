@@ -1,0 +1,12 @@
+/* V15.5: in-page ink confirmation, including native fullscreen. */
+#lumeraInkConfirm{position:fixed!important;inset:0!important;z-index:2147483647!important;display:grid!important;place-items:center!important;padding:24px;box-sizing:border-box;background:rgba(4,15,27,.68);font:16px system-ui,sans-serif;touch-action:manipulation;isolation:isolate;}
+#lumeraInkConfirm section{box-sizing:border-box;width:min(440px,100%);padding:26px;border:1px solid #426277;border-radius:20px;background:#142b3e;color:#f4f8fc;box-shadow:0 18px 60px #0006;text-align:left;}
+#lumeraInkConfirm h2{font:700 24px/1.2 system-ui,sans-serif;color:inherit;margin:0 0 12px;padding:0;}
+#lumeraInkConfirm p{font:400 16px/1.5 system-ui,sans-serif;color:#bfd0dd;margin:0 0 24px;}
+#lumeraInkConfirm .lum-ink-actions{display:flex;justify-content:flex-end;gap:12px;flex-wrap:wrap;}
+#lumeraInkConfirm button{min-height:48px;min-width:100px;padding:10px 18px;border:1px solid #47667d;border-radius:10px;font:600 16px system-ui,sans-serif;background:#263e53;color:#fff;cursor:pointer;touch-action:manipulation;}
+#lumeraInkConfirm [data-ink-clear]{background:#b82f46;color:white;border-color:#b82f46;}
+#lumeraInkConfirm button:focus-visible{outline:3px solid #5bd9e6;outline-offset:3px;}
+html.app-light #lumeraInkConfirm section{background:#fff;color:#132e42;border-color:#d7e3ec;}
+html.app-light #lumeraInkConfirm p{color:#40566a;}
+html.app-light #lumeraInkConfirm [data-ink-cancel]{background:#edf4f8;color:#173548;border-color:#c9dce7;}
