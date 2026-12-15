@@ -1,4 +1,4 @@
-LUMERA 360 — DESKTOP ELITE V16.0
+LUMERA 360 — DESKTOP ELITE V16.1
 
 This is the complete student website built from the stable iPad V15.5 Classroom Edition. It retains all original lesson files, Firebase client settings, and V12 security-rule compatibility. The desktop dashboard adds a fixed navigation rail, published updates beside the learning dashboard, global class-scoped search, dedicated study materials, local browser bookmarks, and a classroom lesson launcher. Bookmarks are local to each browser/account, not Firebase-synchronized. Existing learning history, attempts, profile and cloud content use the same Firebase paths as Android and iPad. Videos open in YouTube/browser. Not every lesson supports advanced drawing tools; existing tool availability is unchanged.
 
@@ -16,3 +16,6 @@ Once served over HTTPS, the PWA manifest and service worker allow supported brow
 
 SECURITY AND TESTING
 Client-side login gates do not make static lesson files private on a public GitHub Pages repository. Published content and student data are controlled by the existing Firestore rules; practice scores are for self-study. Live Firebase, production PWA installation and real classroom fullscreen/pen behavior have not been tested for this release. The isolated Chromium preview with mock student data passed search, bookmarks, materials, class 9 navigation, quiz exit/cancel, themes, and mobile navigation. The mock was never included in this package.
+
+V16.1 UPDATE FOR EXISTING WEBSITE
+Copy the complete extracted files into the existing lumera360-web repository root, replacing files, preserving .git. Commit and push. V16.1 adds a lesson-only stylesheet to correct ink swatches, improve light-mode header contrast, fit more tools into two columns, and reduce model height on shorter desktop screens. Drawing, fullscreen and reveal-scroll scripts are unchanged. Browser runtime testing was blocked; verify on the classroom computer.
